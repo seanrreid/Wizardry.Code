@@ -10,11 +10,11 @@ data and the same dual-page Apple II screen model.
 
 ```bash
 cd wizts
-npm install
-npm run serve     # builds and serves http://localhost:8000
+pnpm install
+pnpm serve        # builds and serves http://localhost:8000
 ```
 
-or `npm run build` and open `public/index.html` from any static server.
+or `pnpm build` and open `public/index.html` from any static server.
 
 Keys are the original's: menu letters, `Return`, `Esc`. In the maze:
 `F/W` forward, `A/L` left, `D/R` right, `K` kick, `C` camp, `S` status,
@@ -25,8 +25,8 @@ The character roster persists in `localStorage`.
 ## Tests
 
 ```bash
-npm test          # bundles tests with esbuild, runs node:test
-npm run typecheck
+pnpm test         # bundles tests with esbuild, runs node:test
+pnpm typecheck
 ```
 
 Headless tests drive the real engine through scripted keystrokes: RNG
