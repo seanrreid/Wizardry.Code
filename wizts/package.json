@@ -1,0 +1,17 @@
+{
+  "name": "wizts",
+  "version": "0.1.0",
+  "description": "Wizardry: Proving Grounds of the Mad Overlord v3.2 — TypeScript/HTML port",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/main.ts --bundle --format=esm --outfile=public/wizardry.js --loader:.json=json",
+    "serve": "esbuild src/main.ts --bundle --format=esm --outfile=public/wizardry.js --loader:.json=json --servedir=public",
+    "typecheck": "tsc --noEmit",
+    "test": "esbuild tests/engine.test.ts --bundle --format=esm --platform=node --external:node:* --outfile=tests/.build/engine.test.mjs && node --test tests/.build/engine.test.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "typescript": "^5.6.0"
+  }
+}
